@@ -31,12 +31,6 @@
   </url>
   
   <url>
-    <lastmod>2025-09-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  
-  <url>
     <loc>https://salvatech.tech/FAQ.html</loc>
     <lastmod>2025-09-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -79,11 +73,4 @@
     <priority>0.7</priority>
   </url>
   
-  <!-- Page de remerciement -->
-  <url>
-    <loc>https://salvatech.tech/merci.html</loc>
-    <lastmod>2025-09-23</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
 </urlset>

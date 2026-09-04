@@ -417,7 +417,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initLiveChat();
     
     // Améliorer tous les formulaires de contact
-    const forms = document.querySelectorAll('#contact-form');
+    const forms = document.querySelectorAll('#homepage-contact-form');
     
     forms.forEach(form => {
         form.addEventListener('submit', async function(event) {

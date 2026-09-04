@@ -339,7 +339,7 @@ class AppointmentSystem {
         status.classList.add('d-none');
     }
 
-    confirmAppointment() {
+    async confirmAppointment() {
         if (!this.selectedService || !this.selectedDate || !this.selectedTime) return;
         
         const formData = {
@@ -357,10 +357,8 @@ class AppointmentSystem {
         };
         
         // Simuler l'enregistrement du rendez-vous
-        this.saveAppointment(formData);
-        
-        // Afficher la confirmation
-        this.showConfirmation(formData);
+        await this.saveAppointment(formData);
+        window.location.href = 'merci.html?type=appointment';
     }
     
     async saveAppointment(formData) {
@@ -373,6 +371,7 @@ class AppointmentSystem {
             await this.sendEmailNotification(formData);
         } catch (error) {
             console.error('Erreur envoi email:', error);
+            throw error;
         }
         
         // Envoyer vers WhatsApp (optionnel)
@@ -476,70 +475,6 @@ class AppointmentSystem {
         }
     }
     
-    showConfirmation(formData) {
-        const modal = new bootstrap.Modal(document.getElementById('confirmationModal'));
-        const confirmationDetails = document.getElementById('confirmation-details');
-        
-        const date = new Date(formData.date);
-        const formattedDate = date.toLocaleDateString('fr-FR', {
-            weekday: 'long',
-            day: 'numeric',
-            month: 'long',
-            year: 'numeric'
-        });
-        
-        const priceText = formData.service.price === 'gratuit' ? 
-            'Gratuit' : `${parseInt(formData.service.price).toLocaleString()} FCFA`;
-        
-        confirmationDetails.innerHTML = `
-            <div class="confirmation-item">
-                <strong>Service:</strong> ${formData.service.title}
-            </div>
-            <div class="confirmation-item">
-                <strong>Date:</strong> ${formattedDate}
-            </div>
-            <div class="confirmation-item">
-                <strong>Heure:</strong> ${formData.time}
-            </div>
-            <div class="confirmation-item">
-                <strong>Urgence:</strong> ${formData.urgency || 'Normal'}
-            </div>
-            <div class="confirmation-item">
-                <strong>Client:</strong> ${formData.name}
-            </div>
-            <div class="confirmation-item">
-                <strong>Téléphone:</strong> ${formData.phone}
-            </div>
-            <div class="confirmation-item">
-                <strong>Prix:</strong> ${priceText}
-            </div>
-        `;
-        
-        modal.show();
-        
-        // Réinitialiser le formulaire après confirmation
-        setTimeout(() => {
-            this.resetForm();
-        }, 2000);
-    }
-    
-    resetForm() {
-        document.getElementById('appointment-form').reset();
-        this.selectedService = null;
-        this.selectedDate = null;
-        this.selectedTime = null;
-        
-        document.querySelectorAll('.appointment-type-card.selected').forEach(card => 
-            card.classList.remove('selected')
-        );
-        
-        document.getElementById('selected-service-info').style.display = 'none';
-        document.getElementById('appointment-summary').style.display = 'none';
-        document.getElementById('time-slots-container').style.display = 'none';
-        
-        this.generateCalendar();
-        this.updateCalendarStatus();
-    }
 }
 
 // Fonction pour mettre à jour les villes selon le pays

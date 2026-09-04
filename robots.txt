@@ -9,7 +9,7 @@ Allow: /
 Disallow: /merci.html
 
 # Sitemap XML pour faciliter l'indexation
-Sitemap: https://salvatech.netlify.app/sitemap.xml
+Sitemap: https://salvatech.tech/sitemap.xml
 
 # Informations de contact (optionnel)
 # Contact: contact@salvatech.sn

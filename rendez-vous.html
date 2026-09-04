@@ -70,7 +70,7 @@
             <div class="row g-4">
                 
                 <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="appointment-type-card" data-service="diagnostic" data-duration="60" data-price="gratuit">
+                    <div class="appointment-type-card" data-service="diagnostic" data-duration="60">
                         <div class="appointment-icon">
                             <i class="fas fa-briefcase"></i>
                         </div>
@@ -80,7 +80,7 @@
                 </div>
 
                 <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="appointment-type-card" data-service="support" data-duration="120" data-price="25000">
+                    <div class="appointment-type-card" data-service="support" data-duration="120">
                         <div class="appointment-icon">
                             <i class="fas fa-network-wired"></i>
                         </div>
@@ -90,7 +90,7 @@
                 </div>
 
                 <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="appointment-type-card" data-service="installation" data-duration="180" data-price="35000">
+                    <div class="appointment-type-card" data-service="installation" data-duration="180">
                         <div class="appointment-icon">
                             <i class="fas fa-database"></i>
                         </div>
@@ -100,7 +100,7 @@
                 </div>
 
                 <div class="col-lg-6 col-md-6 mb-4">
-                    <div class="appointment-type-card" data-service="formation" data-duration="240" data-price="50000">
+                    <div class="appointment-type-card" data-service="formation" data-duration="240">
                         <div class="appointment-icon">
                             <i class="fas fa-robot"></i>
                         </div>
@@ -110,7 +110,7 @@
                 </div>
 
                 <div class="col-lg-6 col-md-6 mb-4">
-                    <div class="appointment-type-card" data-service="conseil" data-duration="90" data-price="30000">
+                    <div class="appointment-type-card" data-service="conseil" data-duration="90">
                         <div class="appointment-icon">
                             <i class="fas fa-users"></i>
                         </div>
@@ -235,10 +235,6 @@
                                                     <option value="urgent">Urgent</option>
                                                 </select>
                                             </div>
-                                            <div class="col-md-6 mb-3">
-                                                <label for="client-email" class="form-label">Email <small class="text-muted">(optionnel mais recommandé)</small></label>
-                                                <input type="email" class="form-control" id="client-email" placeholder="adresse@exemple.com">
-                                            </div>
                                         </div>
 
                                         <div class="mb-4">
@@ -311,36 +307,6 @@
         <p class="mb-0">&copy; 2025 Salva Tech. Tous droits réservés.</p>
     </footer>
 
-    <!-- Modal de confirmation -->
-    <div class="modal fade" id="confirmationModal" tabindex="-1">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header bg-primary text-white">
-                    <h5 class="modal-title">
-                        <i class="fas fa-paper-plane me-2"></i>Demande envoyée !
-                    </h5>
-                </div>
-                <div class="modal-body">
-                    <div class="text-center py-3">
-                        <i class="fas fa-clock fa-4x text-primary mb-3"></i>
-                        <h5>Votre demande de rendez-vous a été envoyée</h5>
-                        <p class="mb-3">Notre équipe vous contactera sous 24h pour confirmer le créneau.</p>
-                        <div id="confirmation-details" class="alert alert-light">
-                            <!-- Détails du rendez-vous -->
-                        </div>
-                        <p class="text-muted small">
-                            En cas d'urgence, contactez-nous au <strong>+221 77 240 48 48</strong>
-                        </p>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
-                    <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- Bouton WhatsApp flottant -->
     <a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech%2C%20j%27aimerais%20prendre%20rendez-vous%20pour%20une%20intervention." class="whatsapp-float" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
@@ -349,7 +315,6 @@
 
     <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="notification-config.js"></script>
     <script src="script.js"></script>
     <script src="appointment.js"></script>
 </body>
