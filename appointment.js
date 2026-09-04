@@ -70,7 +70,6 @@ class AppointmentSystem {
             type: card.dataset.service,
             title: card.querySelector('h5').textContent,
             duration: parseInt(card.dataset.duration),
-            price: card.dataset.price
         };
         
         // Afficher les informations du service
@@ -89,13 +88,8 @@ class AppointmentSystem {
         const serviceInfoDiv = document.getElementById('selected-service-info');
         const serviceDetails = document.getElementById('service-details');
         
-        const priceText = this.selectedService.price === 'gratuit' ? 
-            'Gratuit' : `${parseInt(this.selectedService.price).toLocaleString()} FCFA`;
-        
         serviceDetails.innerHTML = `
             <div><strong>${this.selectedService.title}</strong></div>
-            <div>Durée: ${this.selectedService.duration} minutes</div>
-            <div>Prix: ${priceText}</div>
         `;
         
         serviceInfoDiv.style.display = 'block';
@@ -281,9 +275,6 @@ class AppointmentSystem {
             year: 'numeric'
         });
         
-        const priceText = this.selectedService.price === 'gratuit' ? 
-            'Gratuit' : `${parseInt(this.selectedService.price).toLocaleString()} FCFA`;
-        
         const urgencyText = document.getElementById('client-urgency')?.value || 'Normal';
 
         summaryContent.innerHTML = `
@@ -297,15 +288,11 @@ class AppointmentSystem {
             </div>
             <div class="summary-item">
                 <i class="fas fa-clock me-2"></i>
-                ${this.selectedTime} (${this.selectedService.duration} min)
+                ${this.selectedTime}
             </div>
             <div class="summary-item">
                 <i class="fas fa-exclamation-circle me-2"></i>
                 Urgence: ${urgencyText}
-            </div>
-            <div class="summary-item">
-                <i class="fas fa-money-bill me-2"></i>
-                ${priceText}
             </div>
         `;
         

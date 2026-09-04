@@ -30,7 +30,6 @@
           <li class="nav-item"><a class="nav-link text-white active" href="devis.html">Devis</a></li>
           <li class="nav-item"><a class="nav-link text-white" href="rendez-vous.html">Rendez-vous</a></li>
           <li class="nav-item"><a class="nav-link text-white" href="FAQ.html">FAQ</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="temoignages.html">Témoignages</a></li>
           <li class="nav-item"><a class="nav-link text-white" href="index.html#contact">Contact</a></li>
         </ul>
       </div>
@@ -40,8 +39,14 @@
   <!-- Header -->
   <header class="hero-section text-white text-center d-flex align-items-center" style="height: 40vh;">
     <div class="container">
-      <h1 class="display-5 fw-bold fst-italic">Demander un devis</h1>
-      <p class="lead">Décrivez vos besoins et recevez une estimation personnalisée</p>
+      <h1 id="quote-heading" class="display-5 fw-bold fst-italic no-typewriter">Votre projet</h1>
+      <script>
+        (function() {
+          const isEnterprise = new URLSearchParams(window.location.search).get('parcours') === 'entreprise';
+          document.getElementById('quote-heading').textContent = isEnterprise ? 'Cadrer votre projet data' : 'Cadrer votre projet PME';
+        })();
+      </script>
+      <p id="quote-intro" class="lead">Sélectionnez vos équipements et votre accompagnement pour recevoir une première estimation.</p>
     </div>
   </header>
 
@@ -52,12 +57,9 @@
         <div class="col-md-10">
           <div class="calculator-card">
             <div class="text-center mb-5">
-              <h2 class="text-primary-blue mb-2">🛒 Choisissez vos services</h2>
-              <p class="text-muted mb-2">Cliquez pour sélectionner</p>
-              <div class="alert alert-info d-inline-flex align-items-center">
-                <i class="fas fa-info-circle me-2"></i>
-                <small><strong>Prix indicatifs</strong> - Le tarif final sera ajusté selon vos besoins spécifiques</small>
-              </div>
+              <h2 id="quote-selection-heading" class="text-primary-blue mb-2">Sélectionnez vos besoins</h2>
+              <p id="quote-selection-intro" class="text-muted mb-2">Sélectionnez les éléments qui correspondent à votre activité.</p>
+              <p class="text-muted">Nous vous recontacterons après analyse de votre contexte pour établir une proposition adaptée.</p>
             </div>
             
             <!-- Grille ultra-simple -->
@@ -70,30 +72,18 @@
             <div class="selection-summary">
               <div class="d-flex justify-content-between align-items-center mb-3">
                 <h5 class="mb-0">📋 Votre sélection</h5>
-                <small class="text-muted">
-                  <i class="fas fa-tag me-1"></i>Prix de départ
-                </small>
               </div>
               <div id="selected-details" class="mb-3">
                 <div class="no-selection">
                   <i class="fas fa-shopping-cart"></i>
                   <p>Aucun service sélectionné</p>
-                  <small class="text-muted">Les prix affichés sont des tarifs de base</small>
+                  <small class="text-muted">Votre sélection nous aidera à préparer un échange ciblé.</small>
                 </div>
               </div>
             </div>
             
-            <!-- Total -->
-            <div class="total-card text-center">
-              <div class="total-info">
-                <span id="count">0</span> article(s) au total
-              </div>
-              <div class="total-price">
-                <span id="total">0</span> FCFA
-              </div>
-              <div class="total-disclaimer">
-                <small><i class="fas fa-calculator me-1"></i>Estimation de base - Devis personnalisé gratuit</small>
-              </div>
+            <div class="selection-count text-center text-muted">
+              <span id="count">0</span> élément(s) sélectionné(s)
             </div>
               </div>
             </div>
@@ -130,17 +120,18 @@
   <div class="mb-3">
     <label for="type" class="form-label">Type de service souhaité</label>
     <select id="type" name="type" class="form-select">
-      <option>Vente de matériel</option>
-      <option>Installation / Support</option>
-      <option>Développement d’un système de gestion</option>
-      <option>Formation</option>
+      <option>Intégration Sage, Odoo ou Dolibarr</option>
+      <option>Infrastructure et parc informatique</option>
+      <option>Ingénierie data et pipelines ETL</option>
+      <option>API et automatisation Python</option>
+      <option>Accompagnement et formation des équipes</option>
       <option>Autre</option>
     </select>
   </div>
 
   <div class="mb-3">
     <label for="details" class="form-label">Détails du besoin</label>
-    <textarea class="form-control" id="details" name="details" rows="5" placeholder="Décrivez votre besoin ici..." required></textarea>
+    <textarea class="form-control" id="details" name="details" rows="5" placeholder="Décrivez votre activité, vos priorités et le résultat attendu..." required></textarea>
   </div>
 
   <div class="text-center">
@@ -165,6 +156,25 @@
   <!-- Sélecteur ultra-simple -->
   <script src="simple-selector.js"></script>
 
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const isEnterprise = new URLSearchParams(window.location.search).get('parcours') === 'entreprise';
+      if (isEnterprise) {
+        const quoteHeading = document.getElementById('quote-heading');
+        if (quoteHeading) {
+          quoteHeading.textContent = 'Cadrer votre projet data';
+        }
+        document.getElementById('quote-intro').textContent = 'Décrivez vos flux, vos APIs ou vos tâches répétitives pour obtenir un premier cadrage.';
+        document.getElementById('quote-selection-heading').textContent = 'Sélectionnez les sujets à cadrer';
+        document.getElementById('quote-selection-intro').textContent = 'Sélectionnez les briques qui correspondent à votre enjeu technique.';
+        document.getElementById('details').placeholder = 'Décrivez vos sources de données, vos outils et le processus à fiabiliser...';
+        document.getElementById('type').innerHTML = '<option>Ingénierie data et pipelines ETL</option><option>API et automatisation Python</option><option>Architecture de données</option><option>Accompagnement technique</option>';
+      } else {
+        document.getElementById('type').innerHTML = '<option>Intégration Sage, Odoo ou Dolibarr</option><option>Infrastructure et parc informatique</option><option>Installation et sécurisation</option><option>Accompagnement et formation des équipes</option>';
+      }
+    });
+  </script>
+
   <!-- Script d'envoi -->
   <script>
     document.addEventListener('DOMContentLoaded', function() {
@@ -177,7 +187,7 @@
         // Ajouter les services sélectionnés avec quantités
         if (selector) {
           const services = selector.getSelectedServices();
-          const total = document.getElementById('total').textContent;
+          const total = 'Proposition sur étude';
           
           const servicesList = services.map(s => `${s.name} (x${s.quantity})`).join(', ');
           const detailedList = services.map(s => `${s.name}: ${s.quantity} × ${s.price.toLocaleString()} = ${(s.price * s.quantity).toLocaleString()} FCFA`).join('\n');

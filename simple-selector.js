@@ -2,16 +2,22 @@
 class SimpleServiceSelector {
     constructor() {
         this.selected = new Map(); // Maintenant on stocke id -> quantité
-        this.services = [
-            { id: 'pc-bureau', name: 'PC de Bureau', price: 320000, icon: '💻' },
-            { id: 'pc-portable', name: 'PC Portable', price: 320000, icon: '💻' },
+        this.mode = new URLSearchParams(window.location.search).get('parcours') === 'entreprise' ? 'entreprise' : 'pme';
+        this.services = this.mode === 'entreprise' ? [
+            { id: 'cadrage-data', name: 'Cadrage data', price: 150000, icon: '📊', quantityAllowed: false },
+            { id: 'api', name: 'API métier', price: 300000, icon: '🔗', quantityAllowed: false },
+            { id: 'pipeline-etl', name: 'Pipeline de données', price: 350000, icon: '🗂️', quantityAllowed: false },
+            { id: 'automatisation', name: 'Automatisation de processus', price: 250000, icon: '⚙️', quantityAllowed: false },
+            { id: 'base-donnees', name: 'Architecture de données', price: 300000, icon: '🛡️', quantityAllowed: false },
+            { id: 'accompagnement-technique', name: 'Accompagnement technique', price: 100000, icon: '🤝', quantityAllowed: false }
+        ] : [
+            { id: 'pc-bureau', name: 'PC de bureau', price: 320000, icon: '💻' },
+            { id: 'pc-portable', name: 'PC portable', price: 320000, icon: '💻' },
             { id: 'imprimante', name: 'Imprimante', price: 90000, icon: '🖨️' },
             { id: 'onduleur', name: 'Onduleur', price: 50000, icon: '🔋' },
-            { id: 'installation', name: 'Installation', price: 75000, icon: '🔧' },
-            { id: 'support', name: 'Support Tech', price: 25000, icon: '🛠️' },
-            { id: 'formation', name: 'Formation', price: 50000, icon: '📚' },
-            { id: 'site-web', name: 'Site Web', price: 200000, icon: '🌐' },
-            { id: 'logiciel', name: 'Logiciel Gestion', price: 150000, icon: '📊' }
+            { id: 'installation', name: 'Installation du parc', price: 75000, icon: '🔧', quantityAllowed: false },
+            { id: 'integration-gestion', name: 'Intégration Sage/Odoo/Dolibarr', price: 150000, icon: '📈', quantityAllowed: false },
+            { id: 'formation', name: 'Formation des équipes', price: 50000, icon: '📚', quantityAllowed: false }
         ];
         this.render();
     }
@@ -28,11 +34,10 @@ class SimpleServiceSelector {
                 <div class="service-card ${isSelected ? 'selected' : ''}" onclick="selector.toggle('${service.id}')">
                     <div class="service-icon">${service.icon}</div>
                     <div class="service-name">${service.name}</div>
-                    <div class="service-price">${service.price.toLocaleString()} F</div>
                     <div class="service-check">
                         <i class="fas fa-check"></i>
                     </div>
-                    ${isSelected ? `
+                    ${isSelected && service.quantityAllowed !== false ? `
                         <div class="quantity-section" onclick="event.stopPropagation()">
                             <div class="quantity-label">Quantité :</div>
                             <div class="quantity-controls">
@@ -127,10 +132,9 @@ class SimpleServiceSelector {
                             <span class="item-icon">${service.icon}</span>
                             <div class="item-details">
                                 <div class="item-name">${service.name}</div>
-                                <div class="item-calc">${service.price.toLocaleString()} × ${qty}</div>
+                                <div class="item-calc">${service.quantityAllowed === false ? 'Service sélectionné' : `Quantité : ${qty}`}</div>
                             </div>
                         </div>
-                        <div class="item-total">${subtotal.toLocaleString()} F</div>
                     </div>
                 `;
             }

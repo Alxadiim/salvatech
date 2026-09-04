@@ -57,7 +57,7 @@ function initNavbarScroll() {
 // EFFET MACHINE À ÉCRIRE
 // ========================================
 function initTypeWriter() {
-    const element = document.querySelector('.hero-section h1');
+    const element = document.querySelector('.hero-section h1:not(.no-typewriter)');
     if (!element) return;
 
     const text = element.textContent;
@@ -100,9 +100,8 @@ function initParallax() {
 // ========================================
 function initCounters() {
     const counters = [
-        { element: '#clients-count', target: 150, suffix: '+' },
-        { element: '#projects-count', target: 200, suffix: '+' },
-        { element: '#years-count', target: 5, suffix: ' ans' }
+        { element: '#projects-count', target: 30, suffix: '+' },
+        { element: '#years-count', target: 4, suffix: ' ans' }
     ];
 
     const animateCounter = (counter) => {
