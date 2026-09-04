@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', function() {
     initNavbarScroll();
     initTypeWriter();
     initParallax();
-    initCounters();
     initSmoothScroll();
     initDarkMode();
 });
@@ -93,49 +92,6 @@ function initParallax() {
             heroSection.style.transform = `translateY(${scrolled * 0.5}px)`;
         }
     });
-}
-
-// ========================================
-// COMPTEURS ANIMÉS
-// ========================================
-function initCounters() {
-    const counters = [
-        { element: '#projects-count', target: 30, suffix: '+' },
-        { element: '#years-count', target: 4, suffix: ' ans' }
-    ];
-
-    const animateCounter = (counter) => {
-        const element = document.querySelector(counter.element);
-        if (!element) return;
-
-        let current = 0;
-        const increment = counter.target / 50;
-        
-        const timer = setInterval(() => {
-            current += increment;
-            if (current >= counter.target) {
-                element.textContent = counter.target + counter.suffix;
-                clearInterval(timer);
-            } else {
-                element.textContent = Math.floor(current) + counter.suffix;
-            }
-        }, 50);
-    };
-
-    // Observer pour déclencher l'animation
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                counters.forEach(animateCounter);
-                observer.unobserve(entry.target);
-            }
-        });
-    });
-
-    const statsSection = document.querySelector('#stats');
-    if (statsSection) {
-        observer.observe(statsSection);
-    }
 }
 
 // ========================================
