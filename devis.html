@@ -25,13 +25,15 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link text-white" href="index.html">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="services.html">Services</a></li>
-          <li class="nav-item"><a class="nav-link text-white active" href="devis.html">Devis</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="rendez-vous.html">Rendez-vous</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="FAQ.html">FAQ</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="index.html#contact">Contact</a></li>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link text-white" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="systemes-gestion.html">Salva Soft</a></li>
+            <li class="nav-item"><a class="nav-link text-white active" href="devis.html" aria-current="page">Devis</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="rendez-vous.html">Rendez-vous</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="FAQ.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="index.html#contact">Contact</a></li>
+            <li class="nav-item"><a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech" class="btn btn-success btn-sm ms-lg-2" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i><span class="ms-1">WhatsApp</span></a></li>
         </ul>
       </div>
     </div>
@@ -44,7 +46,7 @@
       <script>
         (function() {
           const isEnterprise = new URLSearchParams(window.location.search).get('parcours') === 'entreprise';
-          document.getElementById('quote-heading').textContent = isEnterprise ? 'Cadrer votre projet data' : 'Cadrer votre projet PME';
+          document.getElementById('quote-heading').textContent = isEnterprise ? 'Cadrer votre projet de développement ou data' : 'Cadrer votre projet PME';
         })();
       </script>
       <p id="quote-intro" class="lead">Sélectionnez vos équipements et votre accompagnement pour recevoir une première estimation.</p>
@@ -121,8 +123,9 @@
   <div class="mb-3">
     <label for="type" class="form-label">Type de service souhaité</label>
     <select id="type" name="type" class="form-select">
-      <option>Intégration Sage, Odoo ou Dolibarr</option>
+      <option>Logiciel de gestion Salva Soft</option>
       <option>Infrastructure et parc informatique</option>
+      <option>Développement d'application ou de site web</option>
       <option>Ingénierie data et pipelines ETL</option>
       <option>API et automatisation Python</option>
       <option>Accompagnement et formation des équipes</option>
@@ -147,7 +150,7 @@
 
   <!-- Footer -->
   <footer class="py-3 text-white text-center bg-primary-blue">
-    <p class="mb-0">&copy; 2025 Salva Tech. Tous droits réservés.</p>
+    <p class="mb-0">&copy; 2026 Salva Tech. Tous droits réservés.</p>
   </footer>
 
   <!-- Bootstrap JS -->
@@ -163,15 +166,15 @@
       if (isEnterprise) {
         const quoteHeading = document.getElementById('quote-heading');
         if (quoteHeading) {
-          quoteHeading.textContent = 'Cadrer votre projet data';
+          quoteHeading.textContent = 'Cadrer votre projet de développement ou data';
         }
-        document.getElementById('quote-intro').textContent = 'Décrivez vos flux, vos APIs ou vos tâches répétitives pour obtenir un premier cadrage.';
+        document.getElementById('quote-intro').textContent = 'Décrivez votre application, votre site, vos flux de données ou vos tâches répétitives pour obtenir un premier cadrage.';
         document.getElementById('quote-selection-heading').textContent = 'Sélectionnez les sujets à cadrer';
         document.getElementById('quote-selection-intro').textContent = 'Sélectionnez les briques qui correspondent à votre enjeu technique.';
         document.getElementById('details').placeholder = 'Décrivez vos sources de données, vos outils et le processus à fiabiliser...';
-        document.getElementById('type').innerHTML = '<option>Ingénierie data et pipelines ETL</option><option>API et automatisation Python</option><option>Architecture de données</option><option>Accompagnement technique</option>';
+        document.getElementById('type').innerHTML = '<option>Développement d\'application ou de site web</option><option>Ingénierie data et pipelines ETL</option><option>API et automatisation Python</option><option>Architecture de données</option><option>Accompagnement technique</option>';
       } else {
-        document.getElementById('type').innerHTML = '<option>Intégration Sage, Odoo ou Dolibarr</option><option>Infrastructure et parc informatique</option><option>Installation et sécurisation</option><option>Accompagnement et formation des équipes</option>';
+        document.getElementById('type').innerHTML = '<option>Logiciel de gestion Salva Soft</option><option>Infrastructure et parc informatique</option><option>Installation et sécurisation</option><option>Accompagnement et formation des équipes</option>';
       }
     });
   </script>

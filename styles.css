@@ -3942,3 +3942,55 @@ html {
 [data-theme="dark"] .selected-item:hover {
     background: rgba(0,121,191,0.1);
 }
+
+
+/* ========================================
+   ACCUEIL (refonte du 15/12/2026)
+   ======================================== */
+.stack-intro { text-align: center; }
+
+.acc-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.acc-actions .btn { font-weight: 600; }
+@media (max-width: 575px) { .acc-actions .btn { flex: 1 1 100%; } }
+
+.acc-service {
+    display: flex; flex-direction: column; height: 100%;
+    padding: 1.75rem 1.5rem; border-radius: var(--border-radius);
+    background: #fff; border: 1px solid #e3e8ed; color: #3d4a57; text-decoration: none;
+    transition: var(--transition);
+}
+.acc-service:hover { border-color: var(--secondary-blue); box-shadow: 0 10px 30px var(--shadow-color); transform: translateY(-3px); color: #3d4a57; }
+.acc-service h3 { font-size: 1.15rem; color: var(--primary-blue); margin: 0 0 0.5rem; }
+.acc-service p { font-size: 0.95rem; flex: 1; margin-bottom: 1rem; }
+.acc-icone {
+    width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center;
+    background: #e6f6fd; color: var(--primary-blue); font-size: 1.35rem; margin-bottom: 1rem;
+}
+.acc-lien { font-weight: 600; color: #0a6ea8; }
+
+.acc-salvasoft { background: linear-gradient(135deg, #0f2a44 0%, var(--primary-blue) 100%); }
+.acc-salvasoft .eyebrow { color: #ffc107; }
+.acc-liste { list-style: none; padding: 0; margin: 0; }
+.acc-liste li { display: flex; gap: 0.6rem; align-items: baseline; margin-bottom: 0.45rem; color: #dce6f0; }
+.acc-liste i { color: #4fd1a5; }
+.acc-ticket { max-width: 380px; margin: 0 auto; }
+.acc-ticket-papier { background: #fff; color: #14212e; border-radius: 14px; padding: 1.25rem 1.4rem; box-shadow: 0 18px 40px rgba(0,0,0,0.3); }
+.acc-ticket-papier hr { border-top: 1px dashed #b8c2cc; opacity: 1; margin: 0.6rem 0; }
+.acc-paye { display: inline-block; margin-top: 0.6rem; font-size: 0.8rem; font-weight: 600; color: #1f6b45; background: #e3f3ea; border-radius: 6px; padding: 0.2rem 0.6rem; }
+.acc-ticket-ecriture { background: #163a5c; border: 1px solid #4e79a5; border-radius: 14px; padding: 1rem 1.25rem; color: #e6eef6; font-variant-numeric: tabular-nums; }
+.acc-ecriture-titre { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; color: #ffc107; margin-bottom: 0.3rem; }
+
+.acc-etapes { list-style: none; padding: 0; margin: 0; counter-reset: etape; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.acc-etapes li { counter-increment: etape; background: #fff; border: 1px solid #e3e8ed; border-radius: var(--border-radius); padding: 1.5rem; }
+.acc-etapes li::before { content: counter(etape); display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--primary-blue); color: #fff; font-weight: 700; margin-bottom: 0.9rem; }
+.acc-etapes h3 { font-size: 1.05rem; color: var(--primary-blue); margin-bottom: 0.4rem; }
+.acc-etapes p { margin: 0; font-size: 0.95rem; color: #4a5866; }
+@media (max-width: 991px) { .acc-etapes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) { .acc-etapes { grid-template-columns: 1fr; } }
+
+/* Accueil : le contenu commence plus haut, sans grand vide */
+#accueil-hero .hero-content { margin-bottom: 0; }
+@media (min-width: 769px) { #accueil-hero { min-height: 72vh; } }
+
+/* Mode sombre : les nouvelles cartes suivent le thème */
+[data-theme="dark"] .acc-service, [data-theme="dark"] .acc-etapes li { background: var(--card-bg); border-color: var(--border-color); color: var(--text-color); }

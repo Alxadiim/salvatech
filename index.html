@@ -3,15 +3,14 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-    <title>Salva Tech | Intégration de gestion et ingénierie data au Sénégal</title>
+    <title>Salva Tech | Logiciel de gestion, matériel, dépannage et développement informatique à Dakar</title>
     <link rel="canonical" href="https://www.salvatech.sn/" />
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Salva Tech accompagne les PME avec Sage, Odoo, Dolibarr et des parcs informatiques clés en main. Nous concevons aussi des APIs, pipelines data et automatisations Python pour les entreprises au Sénégal." />
-    <meta name="keywords" content="intégrateur Sage Sénégal, intégrateur Odoo Dakar, Dolibarr Sénégal, ingénierie data, automatisation Python, API FastAPI, infrastructure informatique PME" />
+    <meta name="description" content="Salva Tech équipe et accompagne les commerces et PME au Sénégal : logiciel de gestion Salva Soft, matériel informatique, dépannage, maintenance, développement d'applications et de sites web, data et automatisation." />
+    <meta name="keywords" content="logiciel de gestion Sénégal, Salva Soft, logiciel de caisse Dakar, matériel informatique Dakar, dépannage informatique, maintenance, développement web Dakar, application mobile Sénégal, automatisation Python" />
     <meta name="author" content="Salva Tech" />
     <meta name="robots" content="index, follow" />
-    </script>
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
@@ -33,92 +32,149 @@
                 <i class="fas fa-bars text-white"></i>
             </button>
             <div class="collapse navbar-collapse" id="navMenu">
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link text-white active" href="#" aria-current="page">Accueil</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="services.html">Services</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="collaboration.html">Collaboration</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="devis.html"><span class="d-lg-none">Devis</span><span class="d-none d-lg-inline">Demander un devis</span></a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="rendez-vous.html"><span class="d-lg-none">RDV</span><span class="d-none d-lg-inline">Rendez-vous</span></a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="systemes-gestion.html">Salva Soft</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="devis.html">Devis</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="rendez-vous.html">Rendez-vous</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="FAQ.html">FAQ</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="#about">À propos</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
-                    <li class="nav-item">
-                        <a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech" class="btn btn-success btn-sm me-2" target="_blank" title="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
-                            <span class="d-none d-lg-inline ms-1">WhatsApp</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <button class="btn btn-link text-white p-2" id="darkModeToggle" title="Mode sombre">
-                            <i class="fas fa-moon"></i>
-                        </button>
-                    </li>
+                    <li class="nav-item"><a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech" class="btn btn-success btn-sm ms-lg-2" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i><span class="ms-1">WhatsApp</span></a></li>
+                    <li class="nav-item"><button class="btn btn-link text-white p-2" id="darkModeToggle" title="Mode sombre" aria-label="Mode sombre"><i class="fas fa-moon"></i></button></li>
                 </ul>
             </div>
         </div>
     </nav>
 
     <!-- Section Hero -->
-<header class="hero-section text-white d-flex align-items-center" aria-labelledby="hero-heading">
+<header id="accueil-hero" class="hero-section text-white d-flex align-items-center" aria-labelledby="hero-heading">
     <div class="container">
         <div class="hero-content">
-            <span class="eyebrow">Technologie utile. Décisions plus sûres.</span>
-            <h1 id="hero-heading" class="display-4 fw-bold">Des systèmes qui donnent de l'avance à votre entreprise.</h1>
-            <p class="lead">Salva Tech transforme vos opérations en résultats mesurables : une gestion mieux maîtrisée pour les PME et une ingénierie data fiable pour les organisations en croissance.</p>
-            <p class="small hero-proof mb-4">Implanté au Sénégal • Conseil, intégration et accompagnement durable</p>
-        </div>
-        <div class="row g-3 hero-paths text-start">
-            <div class="col-lg-6"><a href="devis.html?parcours=pme" class="hero-path hero-path-business h-100"><span class="hero-path-icon"><i class="fas fa-store"></i></span><span><strong>Espace PME &amp; Commerces</strong><small>Modernisez votre gestion, sécurisez vos stocks et équipez vos équipes.</small></span><i class="fas fa-arrow-right path-arrow"></i></a></div>
-            <div class="col-lg-6"><a href="devis.html?parcours=entreprise" class="hero-path hero-path-enterprise h-100"><span class="hero-path-icon"><i class="fas fa-chart-line"></i></span><span><strong>Espace Entreprises &amp; Grands Comptes</strong><small>Industrialisez vos données, vos APIs et vos processus métiers.</small></span><i class="fas fa-arrow-right path-arrow"></i></a></div>
-        </div>
-        <div class="d-flex flex-column flex-md-row gap-3 mt-4">
-            <a href="rendez-vous.html" class="btn btn-warning"><i class="fas fa-calendar-alt me-2"></i>Parler à un expert</a>
-            <a href="devis.html?parcours=entreprise" class="btn btn-outline-light">Demander un cadrage</a>
+            <span class="eyebrow">Services informatiques aux entreprises • Dakar, Sénégal</span>
+            <h1 id="hero-heading" class="display-4 fw-bold no-typewriter">Logiciel de gestion, matériel, dépannage et développement pour votre entreprise.</h1>
+            <p class="lead">Nous équipons, développons et accompagnons les commerces et les entreprises au Sénégal, du premier poste à l'application sur mesure.</p>
+            <div class="acc-actions">
+                <a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech%2C%20j%27aimerais%20parler%20de%20mon%20besoin." class="btn btn-success btn-lg" target="_blank" rel="noopener"><i class="fab fa-whatsapp me-2"></i>Écrire sur WhatsApp</a>
+                <a href="devis.html" class="btn btn-warning btn-lg"><i class="fas fa-file-alt me-2"></i>Demander un devis</a>
+            </div>
+            <p class="small hero-proof mt-3 mb-0"><i class="fas fa-phone me-1"></i> <a href="tel:+221772404848" class="text-white">77 240 48 48</a> • Devis gratuit et sans engagement</p>
         </div>
     </div>
 </header>
 
-
     <!-- Services -->
     <section id="services" class="py-5 bg-light" aria-labelledby="services-heading">
         <div class="container">
-            <div class="section-intro text-center mb-5"><span class="eyebrow text-primary-blue">Deux expertises, un même objectif</span><h2 id="services-heading" class="text-primary-blue">Nos Services</h2><p class="lead">Des solutions concrètes pour mieux piloter, automatiser et faire grandir votre activité.</p></div>
+            <div class="section-intro text-center mb-5">
+                <span class="eyebrow text-primary-blue">Ce que nous faisons</span>
+                <h2 id="services-heading" class="text-primary-blue">Quatre métiers, un seul interlocuteur</h2>
+                <p class="lead">Pour vos outils, votre matériel, vos applications et vos données, un seul prestataire suit votre projet du début à la fin.</p>
+            </div>
             <div class="row g-4">
-                <div class="col-lg-6" id="gestion"><article class="service-pillar service-pillar-business h-100"><div class="pillar-heading"><i class="fas fa-briefcase"></i><div><span class="pillar-audience">Pour les PME &amp; commerces</span><h3>Solutions de Gestion &amp; Infrastructure</h3></div></div><p>Nous intégrons les outils reconnus qui correspondent à votre activité et vous livrons un environnement de travail fiable, simple à utiliser et prêt à évoluer.</p><ul class="impact-list"><li><i class="fas fa-check"></i><span><strong>Une gestion enfin centralisée</strong><br>Intégration de Sage, Odoo ou Dolibarr selon vos priorités.</span></li><li><i class="fas fa-check"></i><span><strong>Des stocks sous contrôle</strong><br>Moins de ruptures, moins de pertes et une visibilité claire sur vos marges.</span></li><li><i class="fas fa-check"></i><span><strong>Un parc opérationnel dès le premier jour</strong><br>Fourniture, installation et sécurisation de vos équipements informatiques.</span></li></ul><a href="devis.html?parcours=pme" class="pillar-link">Cadrer votre projet PME <i class="fas fa-arrow-right ms-2"></i></a></article></div>
-                <div class="col-lg-6" id="data"><article class="service-pillar service-pillar-enterprise h-100"><div class="pillar-heading"><i class="fas fa-project-diagram"></i><div><span class="pillar-audience">Pour les directions techniques &amp; grands comptes</span><h3>Ingénierie Data &amp; Automatisation</h3></div></div><p>Nous fiabilisons vos flux d'information et automatisons les tâches qui ralentissent vos équipes, avec une architecture conçue pour durer.</p><ul class="impact-list"><li><i class="fas fa-check"></i><span><strong>Des données disponibles au bon moment</strong><br>Pipelines ETL et bases structurées pour des décisions plus rapides.</span></li><li><i class="fas fa-check"></i><span><strong>Des processus qui tournent sans friction</strong><br>Automatisation des tâches répétitives et des intégrations métiers.</span></li><li><i class="fas fa-check"></i><span><strong>Des services prêts à monter en charge</strong><br>APIs robustes et systèmes backend conçus pour vos exigences.</span></li></ul><a href="devis.html?parcours=entreprise" class="pillar-link">Cadrer un projet data <i class="fas fa-arrow-right ms-2"></i></a></article></div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="systemes-gestion.html" class="acc-service">
+                        <span class="acc-icone"><i class="fas fa-cash-register"></i></span>
+                        <h3>Logiciel de gestion</h3>
+                        <p>Caisse, stock, ventes et comptabilité avec Salva Soft, notre logiciel, installé et paramétré pour vous.</p>
+                        <span class="acc-lien">En savoir plus <i class="fas fa-arrow-right ms-1"></i></span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="vente-materiel.html" class="acc-service">
+                        <span class="acc-icone"><i class="fas fa-laptop"></i></span>
+                        <h3>Matériel informatique</h3>
+                        <p>Ordinateurs, imprimantes, réseau, onduleurs et packs bureau, avec prix indicatifs et installation.</p>
+                        <span class="acc-lien">Voir le catalogue <i class="fas fa-arrow-right ms-1"></i></span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="installation-support.html" class="acc-service">
+                        <span class="acc-icone"><i class="fas fa-tools"></i></span>
+                        <h3>Dépannage et maintenance</h3>
+                        <p>Installation, réparation et contrats de maintenance pour que vos postes et votre réseau restent opérationnels.</p>
+                        <span class="acc-lien">Voir les tarifs <i class="fas fa-arrow-right ms-1"></i></span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <a href="services.html#developpement" class="acc-service">
+                        <span class="acc-icone"><i class="fas fa-code"></i></span>
+                        <h3>Développement et data</h3>
+                        <p>Applications web et mobiles, sites web, APIs et automatisations, développés sur mesure pour votre activité.</p>
+                        <span class="acc-lien">En savoir plus <i class="fas fa-arrow-right ms-1"></i></span>
+                    </a>
+                </div>
+            </div>
+            <p class="text-center mt-4 mb-0 small">Aussi : <a href="conseil-audit.html">conseil et audit</a> • <a href="formations.html">formation de vos équipes</a></p>
+        </div>
+    </section>
+
+    <!-- Salva Soft -->
+    <section id="salva-soft" class="py-5 acc-salvasoft text-white" aria-labelledby="salvasoft-heading">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <span class="eyebrow">Notre logiciel</span>
+                    <h2 id="salvasoft-heading" class="mb-3">Salva Soft : chaque vente fait sa comptabilité</h2>
+                    <p class="lead">Caisse, ventes, stock et comptabilité SYSCOHADA dans un seul logiciel, conçu à Dakar pour les commerces du Sénégal.</p>
+                    <ul class="acc-liste">
+                        <li><i class="fas fa-check"></i>Fonctionne même sans Internet, en boutique ou en ligne</li>
+                        <li><i class="fas fa-check"></i>Paiements Wave et Orange Money</li>
+                        <li><i class="fas fa-check"></i>Stock par dépôt, factures envoyées par WhatsApp</li>
+                        <li><i class="fas fa-check"></i>Écritures comptables passées automatiquement</li>
+                    </ul>
+                    <div class="acc-actions mt-4">
+                        <a href="https://salva-soft.com" class="btn btn-warning" target="_blank" rel="noopener">Découvrir Salva Soft <i class="fas fa-external-link-alt ms-1"></i></a>
+                        <a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech%2C%20j%27aimerais%20une%20d%C3%A9monstration%20de%20Salva%20Soft." class="btn btn-outline-light" target="_blank" rel="noopener">Demander une démonstration</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="acc-ticket" role="img" aria-label="Exemple : un ticket de 45 000 F payé par Wave passe tout seul son écriture comptable">
+                        <div class="acc-ticket-papier" aria-hidden="true">
+                            <div class="d-flex justify-content-between small text-muted fw-semibold"><span>TICKET TK-2026-000124</span><span>10/12</span></div>
+                            <hr>
+                            <div class="d-flex justify-content-between"><span>Carreaux 60×60 × 12</span><span>36 000</span></div>
+                            <div class="d-flex justify-content-between"><span>Colle carrelage × 2</span><span>9 000</span></div>
+                            <hr>
+                            <div class="d-flex justify-content-between fw-bold"><span>Total</span><span>45 000 F</span></div>
+                            <span class="acc-paye">Payé par Wave</span>
+                        </div>
+                        <div class="text-center my-2" aria-hidden="true"><i class="fas fa-arrow-down"></i></div>
+                        <div class="acc-ticket-ecriture" aria-hidden="true">
+                            <div class="acc-ecriture-titre">ÉCRITURE PASSÉE AUTOMATIQUEMENT</div>
+                            <div class="d-flex justify-content-between"><span>Wave — débit</span><span>45 000</span></div>
+                            <div class="d-flex justify-content-between"><span>Ventes et TVA — crédit</span><span>45 000</span></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- À propos -->
-    <section id="about" class="py-5">
+    <!-- Méthode -->
+    <section id="methode" class="py-5" aria-labelledby="methode-heading">
         <div class="container">
-            <h2 class="text-center mb-4 text-primary-blue">À propos</h2>
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <p class="lead">Salva Tech est un partenaire technologique basé au Sénégal. Nous aidons les dirigeants à mieux piloter leur activité et les équipes techniques à fiabiliser leurs opérations.</p>
-                    <p>Notre approche commence par vos enjeux métier : comprendre où se perd le temps, où se cache le risque et quelles informations manquent à la décision. Nous intégrons des solutions de gestion leaders pour les PME, puis mobilisons notre expertise en données et en automatisation lorsque vos exigences grandissent.</p>
-                    <div class="alert alert-success">
-                        <i class="fas fa-globe-africa me-2"></i>
-                        <strong>Zone de couverture :</strong> 
-                        <br>🇸🇳 <strong>Sénégal :</strong> Couverture complète sur tout le territoire national
-                        <br>🌍 <strong>Afrique :</strong> Services adaptés aux besoins des entreprises et institutions sur le continent
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="row text-center" id="stats">
-                        <div class="col-4">
-                            <div class="stat-item">
-                                <span class="stat-number text-primary-blue" id="projects-count">Sénégal</span>
-                                <span class="stat-label">Implantation actuelle</span>
-                            </div>
-                        </div>
-                        <div class="col-4">
-                            <div class="stat-item">
-                                <span class="stat-number text-primary-blue" id="years-count">Progressif</span>
-                                <span class="stat-label">Déploiement régional</span>
-                            </div>
-                        </div>
-                    </div>
+            <div class="section-intro text-center mb-5">
+                <span class="eyebrow text-primary-blue">Comment nous travaillons</span>
+                <h2 id="methode-heading" class="text-primary-blue">De votre besoin à un outil qui tourne</h2>
+            </div>
+            <ol class="acc-etapes">
+                <li><h3>Diagnostic</h3><p>Nous écoutons comment vous travaillez : ventes, stock, équipe, matériel existant.</p></li>
+                <li><h3>Devis clair</h3><p>Une proposition détaillée et gratuite, sans engagement.</p></li>
+                <li><h3>Installation</h3><p>Matériel, logiciel et paramétrage chez vous, à votre nom et à vos couleurs.</p></li>
+                <li><h3>Formation et suivi</h3><p>Vos équipes sont formées, et nous restons joignables par téléphone et WhatsApp.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4 text-primary-blue">À propos</h2>
+                    <p class="lead">Salva Tech est une entreprise de services informatiques basée à Dakar. Nous aidons les commerces et les PME à mieux gérer leur activité, et les équipes techniques à fiabiliser leurs systèmes.</p>
+                    <p>Notre approche part de votre métier : comprendre où se perd le temps, où se cache le risque et quelles informations manquent pour décider. Basés à Dakar, nous intervenons au Sénégal selon les projets.</p>
                 </div>
             </div>
         </div>
@@ -127,70 +183,15 @@
     <!-- Notre Stack Technique -->
     <section id="technologies" class="py-5 technical-stack" aria-labelledby="stack-heading">
         <div class="container">
-            <div class="stack-intro text-center">
+            <div class="stack-intro">
                 <span class="eyebrow text-muted">Pour les équipes techniques</span>
                 <h2 id="stack-heading" class="text-primary-blue">Notre Stack Technique</h2>
                 <p class="text-muted">Des technologies choisies pour la robustesse, la sécurité et la maintenabilité de vos systèmes.</p>
                 <div class="stack-list" aria-label="Technologies maîtrisées"><span>Python</span><span>FastAPI</span><span>Django</span><span>ETL</span><span>PostgreSQL</span><span>NoSQL</span><span>Docker</span><span>CI/CD</span><span>Selenium</span></div>
             </div>
-            
         </div>
     </section>
 
-    <!-- Expansion Régionale -->
-    <section class="py-5 bg-primary-blue text-white">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h2 class="mb-4"><i class="fas fa-globe-africa me-3"></i>Notre Expansion en Afrique</h2>
-                    <p class="lead mb-4">Depuis le Sénégal, Salva Tech développe progressivement ses services régionaux, au rythme des besoins et des projets de ses clients.</p>
-                    
-                    <div class="row text-center mb-4">
-                        <div class="col-6 col-md-3 mb-3">
-                            <div class="country-flag">🇸🇳</div>
-                            <strong>Sénégal</strong>
-                            <small class="d-block">Couverture complète</small>
-                        </div>
-                        <div class="col-6 col-md-3 mb-3">
-                            <div class="country-flag">🇬🇲</div>
-                            <strong>Gambie</strong>
-                            <small class="d-block">En expansion</small>
-                        </div>
-                        <div class="col-6 col-md-3 mb-3">
-                            <div class="country-flag">🇲🇱</div>
-                            <strong>Mali</strong>
-                            <small class="d-block">Bientôt disponible</small>
-                        </div>
-                        <div class="col-6 col-md-3 mb-3">
-                            <div class="country-flag">🇬🇼</div>
-                            <strong>Guinée-Bissau</strong>
-                            <small class="d-block">Bientôt disponible</small>
-                        </div>
-                    </div>
-                    
-                    <a href="rendez-vous.html" class="btn btn-warning btn-lg">
-                        <i class="fas fa-calendar-alt me-2"></i>Prendre rendez-vous dans votre pays
-                    </a>
-                </div>
-                <div class="col-lg-6">
-                    <div class="expansion-stats">
-                        <div class="stat-card bg-white text-dark text-center p-4 mb-3 rounded">
-                            <h3 class="text-primary-blue mb-2">1</h3>
-                            <p class="mb-0">Pays actuellement couvert</p>
-                        </div>
-                        <div class="stat-card bg-white text-dark text-center p-4 mb-3 rounded">
-                            <h3 class="text-primary-blue mb-2">Sur demande</h3>
-                            <p class="mb-0">Interventions selon le projet</p>
-                        </div>
-                        <div class="stat-card bg-white text-dark text-center p-4 rounded">
-                            <h3 class="text-primary-blue mb-2">À venir</h3>
-                            <p class="mb-0">Ouverture de nouveaux marchés</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
   <!-- Contact -->
 
@@ -247,32 +248,13 @@
 
     <!-- Footer -->
     <footer class="py-3 text-white text-center bg-primary-blue">
-        <p class="mb-0">&copy; 2025 Salva Tech. Tous droits réservés.</p>
+        <p class="mb-0">&copy; 2026 Salva Tech. Tous droits réservés.</p>
     </footer>
 
     <!-- Bouton scroll to top -->
     <button class="scroll-to-top" id="scrollToTop">
         <i class="fas fa-arrow-up"></i>
     </button>
-
-    <!-- Chat en ligne -->
-    <button class="chat-button" id="chat-button">
-        <i class="fas fa-comments"></i>
-    </button>
-
-    <div class="chat-widget" id="chat-widget">
-        <div class="chat-header">
-            <h6><i class="fas fa-headset me-2"></i>Support Salva Tech</h6>
-            <button class="close-chat" id="close-chat">&times;</button>
-        </div>
-        <div class="chat-messages" id="chat-messages"></div>
-        <div class="chat-input-area">
-            <input type="text" class="chat-input" id="chat-input" placeholder="Tapez votre message...">
-            <button class="send-btn" id="send-message">
-                <i class="fas fa-paper-plane"></i>
-            </button>
-        </div>
-    </div>
 
     <!-- Bouton WhatsApp flottant -->
     <a href="https://wa.me/221772404848?text=Bonjour%20Salva%20Tech%2C%20j%27aimerais%20avoir%20plus%20d%27informations%20sur%20vos%20services." class="whatsapp-float" target="_blank" rel="noopener">
