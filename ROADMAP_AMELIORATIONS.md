@@ -12,7 +12,7 @@
 ✅ **Formations Python** : Programme complet 90K FCFA  
 ✅ **Services cohérents** : Python intégré sur toutes les pages  
 
-**URL Live** : https://salvatech.netlify.app  
+**URL Live** : https://www.salvatech.sn  
 **Repository** : https://github.com/Alxadiim/salvatech
 
 ---

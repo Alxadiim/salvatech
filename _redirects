@@ -1,3 +1,5 @@
+https://salvatech.netlify.app/*  https://www.salvatech.sn/:splat  301!
+
 # Redirections Netlify - Salva Tech
 # Domaine principal : https://www.salvatech.sn (réglé dans Netlify).
 # Les redirections vers ce domaine (salvatech.sn, HTTPS) sont faites par Netlify.
