@@ -7,9 +7,10 @@ Allow: /
 
 # Bloquer l'indexation des pages internes
 Disallow: /merci.html
+Disallow: /seo-guide.html
 
 # Sitemap XML pour faciliter l'indexation
-Sitemap: https://salvatech.tech/sitemap.xml
+Sitemap: https://www.salvatech.sn/sitemap.xml
 
 # Informations de contact (optionnel)
 # Contact: contact@salvatech.sn
