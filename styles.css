@@ -1083,7 +1083,8 @@ html {
    ======================================== */
 @media (max-width: 768px) {
     .hero-section {
-        height: 70vh;
+        /* Hauteur libre sur mobile : une hauteur fixe coupait les boutons de l'accueil (15/12/2026) */
+        height: auto;
         padding: 40px 15px;
     }
     
