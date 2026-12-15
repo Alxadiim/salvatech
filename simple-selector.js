@@ -16,7 +16,7 @@ class SimpleServiceSelector {
             { id: 'imprimante', name: 'Imprimante', price: 90000, icon: '🖨️' },
             { id: 'onduleur', name: 'Onduleur', price: 50000, icon: '🔋' },
             { id: 'installation', name: 'Installation du parc', price: 75000, icon: '🔧', quantityAllowed: false },
-            { id: 'integration-gestion', name: 'Intégration Sage/Odoo/Dolibarr', price: 150000, icon: '📈', quantityAllowed: false },
+            { id: 'integration-gestion', name: 'Mise en place de Salva Soft', price: 150000, icon: '📈', quantityAllowed: false },
             { id: 'formation', name: 'Formation des équipes', price: 50000, icon: '📚', quantityAllowed: false }
         ];
         this.render();

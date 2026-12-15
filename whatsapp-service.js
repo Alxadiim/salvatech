@@ -8,7 +8,7 @@ const WhatsAppService = {
         general: "Bonjour Salva Tech, j'aimerais avoir plus d'informations sur vos services.",
         vente: "Bonjour Salva Tech, j'aimerais des informations sur votre matériel informatique.",
         support: "Bonjour Salva Tech, j'ai besoin d'une intervention technique urgente.",
-        gestion: "Bonjour Salva Tech, j'aimerais des informations sur vos logiciels de gestion.",
+        gestion: "Bonjour Salva Tech, j'aimerais des informations sur Salva Soft.",
         audit: "Bonjour Salva Tech, j'aimerais un audit de mon système informatique.",
         formation: "Bonjour Salva Tech, j'aimerais m'inscrire à une formation IT.",
         devis: "Bonjour Salva Tech, j'aimerais obtenir un devis personnalisé.",
