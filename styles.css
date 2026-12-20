@@ -3994,3 +3994,12 @@ html {
 
 /* Mode sombre : les nouvelles cartes suivent le thème */
 [data-theme="dark"] .acc-service, [data-theme="dark"] .acc-etapes li { background: var(--card-bg); border-color: var(--border-color); color: var(--text-color); }
+
+/* Accueil : bandeau « Accompagnement à la digitalisation » (20/12/2026) */
+.acc-digital { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; padding: 1.5rem 1.75rem; border-radius: var(--border-radius);
+    background: #fff; border: 2px solid var(--primary-blue); color: #3d4a57; text-decoration: none; transition: var(--transition); }
+.acc-digital:hover { box-shadow: 0 10px 30px var(--shadow-color); transform: translateY(-2px); color: #3d4a57; }
+.acc-digital .acc-icone { margin-bottom: 0; flex-shrink: 0; }
+.acc-digital-texte { flex: 1 1 320px; }
+.acc-digital .h3 { display: block; font-size: 1.25rem; color: var(--primary-blue); margin-bottom: 0.25rem; }
+[data-theme="dark"] .acc-digital { background: var(--card-bg); color: var(--text-color); }

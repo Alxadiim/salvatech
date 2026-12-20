@@ -123,6 +123,7 @@
   <div class="mb-3">
     <label for="type" class="form-label">Type de service souhaité</label>
     <select id="type" name="type" class="form-select">
+      <option>Accompagnement à la digitalisation</option>
       <option>Logiciel de gestion Salva Soft</option>
       <option>Infrastructure et parc informatique</option>
       <option>Développement d'application ou de site web</option>
@@ -174,7 +175,7 @@
         document.getElementById('details').placeholder = 'Décrivez vos sources de données, vos outils et le processus à fiabiliser...';
         document.getElementById('type').innerHTML = '<option>Développement d\'application ou de site web</option><option>Ingénierie data et pipelines ETL</option><option>API et automatisation Python</option><option>Architecture de données</option><option>Accompagnement technique</option>';
       } else {
-        document.getElementById('type').innerHTML = '<option>Logiciel de gestion Salva Soft</option><option>Infrastructure et parc informatique</option><option>Installation et sécurisation</option><option>Accompagnement et formation des équipes</option>';
+        document.getElementById('type').innerHTML = '<option>Accompagnement à la digitalisation</option><option>Logiciel de gestion Salva Soft</option><option>Infrastructure et parc informatique</option><option>Installation et sécurisation</option><option>Accompagnement et formation des équipes</option>';
       }
     });
   </script>
