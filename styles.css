@@ -1,12 +1,16 @@
 /* Couleurs personnalisées et variables CSS */
 :root {
-    --primary-blue: #001f3f;
-    --secondary-blue: #00bfff;
-    --accent-orange: #ff6b35;
+    /* Charte Salva Tech 2027 */
+    --primary-blue: #0B1F3A;   /* nuit */
+    --secondary-blue: #0A84D6; /* bleu Salva */
+    --deep-blue: #0A5FB0;      /* bleu profond */
+    --cyan: #19C3F0;
+    --link-blue: #0A6FB8;      /* petit texte bleu lisible */
+    --accent-orange: #FF6B35;  /* appels à l'action */
     --light-gray: #f8f9fa;
     --dark-gray: #343a40;
     --success-green: #28a745;
-    --shadow-color: rgba(0, 31, 63, 0.1);
+    --shadow-color: rgba(11, 31, 58, 0.1);
     --gradient-primary: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
     --border-radius: 12px;
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -29,7 +33,7 @@
 }
 
 /* Polices Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+/* Sora (titres) et Inter (textes) sont chargées dans chaque page */
 
 /* Reset et styles de base */
 * {
@@ -48,6 +52,21 @@ body {
 
 .bg-primary-blue {
     background-color: var(--primary-blue) !important;
+}
+
+/* Charte 2027 : titres en Sora, logo dans la barre de navigation */
+h1, h2, h3, h4, h5, .display-4, .section-title {
+    font-family: 'Sora', 'Inter', sans-serif;
+}
+.navbar-brand { padding: 4px 0; }
+.logo-nav { height: 46px; width: auto; display: block; }
+@media (max-width: 575.98px) { .logo-nav { height: 36px; } }
+/* Pas d'italique (charte) ; l'orange est la couleur des appels à l'action, texte nuit dessus */
+body .hero-section .btn { font-style: normal; }
+.btn.btn-warning {
+    --bs-btn-bg: #FF6B35; --bs-btn-border-color: #FF6B35; --bs-btn-color: #0B1F3A;
+    --bs-btn-hover-bg: #F25A22; --bs-btn-hover-border-color: #F25A22; --bs-btn-hover-color: #0B1F3A;
+    --bs-btn-active-bg: #E04E18; --bs-btn-active-border-color: #E04E18; --bs-btn-active-color: #0B1F3A;
 }
 
 /* Keep page bands in separate stacking contexts while scrolling. */
@@ -409,13 +428,13 @@ footer {
 
 .service-badge {
     display: inline-block;
-    background: rgba(0, 191, 255, 0.1);
+    background: rgba(10, 132, 214, 0.1);
     color: var(--secondary-blue);
     padding: 0.25rem 0.5rem;
     border-radius: 20px;
     font-size: 0.75rem;
     margin-top: 0.5rem;
-    border: 1px solid rgba(0, 191, 255, 0.2);
+    border: 1px solid rgba(10, 132, 214, 0.2);
 }
 
 /* Messages d'alerte personnalisés */
@@ -452,7 +471,7 @@ footer {
 
 .testimonial-form .form-control:focus {
     border-color: var(--secondary-blue);
-    box-shadow: 0 0 0 0.2rem rgba(0, 191, 255, 0.25);
+    box-shadow: 0 0 0 0.2rem rgba(10, 132, 214, 0.25);
     background: var(--bg-color);
     color: var(--text-color);
 }
@@ -468,7 +487,7 @@ footer {
 
 .testimonial-form .form-select:focus {
     border-color: var(--secondary-blue);
-    box-shadow: 0 0 0 0.2rem rgba(0, 191, 255, 0.25);
+    box-shadow: 0 0 0 0.2rem rgba(10, 132, 214, 0.25);
 }
 
 .testimonial-form .form-check-input {
@@ -481,7 +500,7 @@ footer {
 }
 
 .testimonial-form .form-check-input:focus {
-    box-shadow: 0 0 0 0.2rem rgba(0, 191, 255, 0.25);
+    box-shadow: 0 0 0 0.2rem rgba(10, 132, 214, 0.25);
 }
 
 /* Call-to-action témoignages */
@@ -489,8 +508,8 @@ footer {
     background: white;
     padding: 3rem 2rem;
     border-radius: var(--border-radius);
-    box-shadow: 0 15px 35px rgba(0,31,63,0.1);
-    border: 1px solid rgba(0,191,255,0.1);
+    box-shadow: 0 15px 35px rgba(11,31,58,0.1);
+    border: 1px solid rgba(10,132,214,0.1);
     position: relative;
     overflow: hidden;
 }
@@ -525,7 +544,7 @@ footer {
 
 .testimonial-cta-card .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(0,31,63,0.3);
+    box-shadow: 0 8px 25px rgba(11,31,58,0.3);
 }
 
 /* Styles responsives pour les témoignages */
@@ -558,7 +577,7 @@ footer {
 .thank-you-card {
     background: white;
     border-radius: var(--border-radius);
-    box-shadow: 0 20px 60px rgba(0,31,63,0.1);
+    box-shadow: 0 20px 60px rgba(11,31,58,0.1);
     padding: 3rem;
     position: relative;
     overflow: hidden;
@@ -598,16 +617,16 @@ footer {
 }
 
 .step-card {
-    background: rgba(0,191,255,0.05);
+    background: rgba(10,132,214,0.05);
     border-radius: var(--border-radius);
     padding: 1.5rem;
     height: 100%;
     transition: var(--transition);
-    border: 1px solid rgba(0,191,255,0.1);
+    border: 1px solid rgba(10,132,214,0.1);
 }
 
 .step-card:hover {
-    background: rgba(0,191,255,0.1);
+    background: rgba(10,132,214,0.1);
     transform: translateY(-5px);
 }
 
@@ -662,7 +681,7 @@ footer {
 
 .actions .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(0,31,63,0.3);
+    box-shadow: 0 10px 30px rgba(11,31,58,0.3);
 }
 
 .actions .btn-outline-primary {
@@ -826,7 +845,7 @@ h4 { font-size: 1.5rem; }
 
 .form-control:focus, .form-select:focus {
     border-color: var(--secondary-blue);
-    box-shadow: 0 0 0 0.25rem rgba(0, 191, 255, 0.15);
+    box-shadow: 0 0 0 0.25rem rgba(10, 132, 214, 0.15);
     background-color: white;
 }
 
@@ -979,7 +998,7 @@ html {
 .stat-number {
     font-size: 2.5rem;
     font-weight: 700;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Sora', 'Inter', sans-serif;
     display: block;
     margin-bottom: 0.5rem;
 }
@@ -1159,7 +1178,7 @@ html {
 }
 
 .accordion-button:focus {
-    box-shadow: 0 0 0 0.25rem rgba(0, 191, 255, 0.15);
+    box-shadow: 0 0 0 0.25rem rgba(10, 132, 214, 0.15);
 }
 
 .accordion-item {
@@ -1365,13 +1384,13 @@ html {
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--secondary-blue);
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Sora', 'Inter', sans-serif;
     transition: var(--transition);
 }
 
 .estimate-note {
     padding: 1rem;
-    background: rgba(0, 191, 255, 0.1);
+    background: rgba(10, 132, 214, 0.1);
     border-radius: var(--border-radius);
     color: var(--primary-blue);
 }
@@ -1395,13 +1414,13 @@ html {
     font-size: 1.5rem;
     cursor: pointer;
     z-index: 1001;
-    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.3);
+    box-shadow: 0 8px 25px rgba(10, 132, 214, 0.3);
     transition: var(--transition);
 }
 
 .chat-button:hover {
     transform: scale(1.1);
-    box-shadow: 0 12px 30px rgba(0, 191, 255, 0.4);
+    box-shadow: 0 12px 30px rgba(10, 132, 214, 0.4);
 }
 
 .chat-widget {
@@ -1640,7 +1659,7 @@ html {
     font-size: 1.1rem;
     font-weight: 700;
     color: var(--secondary-blue);
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Sora', 'Inter', sans-serif;
 }
 
 /* Services inclus */
@@ -1914,7 +1933,7 @@ html {
     font-weight: 700;
     color: var(--secondary-blue);
     margin-bottom: 1rem;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Sora', 'Inter', sans-serif;
 }
 
 /* Cartes technologies */
@@ -1962,7 +1981,7 @@ html {
     border-radius: 50px;
     padding: 12px 30px;
     font-weight: 500;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Sora', 'Inter', sans-serif;
     transition: var(--transition);
     position: relative;
     overflow: hidden;
@@ -2001,12 +2020,12 @@ html {
 .btn-primary {
     background: var(--gradient-primary);
     border: none;
-    box-shadow: 0 4px 15px rgba(0, 191, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(10, 132, 214, 0.3);
 }
 
 .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.4);
+    box-shadow: 0 8px 25px rgba(10, 132, 214, 0.4);
 }
 
 /* Navigation moderne */
@@ -2223,7 +2242,7 @@ html {
 
 .service-link:hover .service-box {
     transform: translateY(-5px);
-    box-shadow: 0 15px 35px rgba(0, 191, 255, 0.2);
+    box-shadow: 0 15px 35px rgba(10, 132, 214, 0.2);
 }
 
 .service-action {
@@ -2641,13 +2660,13 @@ html {
 .appointment-type-card:hover {
     border-color: var(--primary-blue);
     transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(10, 132, 214, 0.15);
 }
 
 .appointment-type-card.selected {
     border-color: var(--primary-blue);
-    background: linear-gradient(135deg, rgba(0, 191, 255, 0.1), rgba(0, 123, 191, 0.1));
-    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.2);
+    background: linear-gradient(135deg, rgba(10, 132, 214, 0.1), rgba(0, 123, 191, 0.1));
+    box-shadow: 0 10px 30px rgba(10, 132, 214, 0.2);
 }
 
 .appointment-type-card::before {
@@ -2876,7 +2895,7 @@ html {
 
 .time-slot.available:hover {
     border-color: var(--primary-blue);
-    background: rgba(0, 191, 255, 0.1);
+    background: rgba(10, 132, 214, 0.1);
 }
 
 .time-slot.selected {
@@ -3421,9 +3440,9 @@ html {
     background: white;
     padding: 2rem;
     border-radius: var(--border-radius);
-    box-shadow: 0 10px 30px rgba(0, 31, 63, 0.1);
+    box-shadow: 0 10px 30px rgba(11, 31, 58, 0.1);
     height: 100%;
-    border: 1px solid rgba(0, 191, 255, 0.1);
+    border: 1px solid rgba(10, 132, 214, 0.1);
 }
 
 .tech-category h4 {
@@ -3445,7 +3464,7 @@ html {
 
 .tech-item:hover {
     transform: translateY(-5px);
-    box-shadow: 0 15px 30px rgba(0, 31, 63, 0.15);
+    box-shadow: 0 15px 30px rgba(11, 31, 58, 0.15);
     border-color: var(--secondary-blue);
     background: white;
 }
